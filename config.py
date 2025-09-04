@@ -1,0 +1,43 @@
+"""
+Configuration settings for PDF Extractor application
+"""
+
+# Application Settings
+APP_NAME = "PDF Extractor Pro"
+APP_VERSION = "2.0.0"
+APP_ICON = "resources/icon.png"
+
+# Window Settings
+WINDOW_WIDTH = 1200
+WINDOW_HEIGHT = 800
+MIN_WINDOW_WIDTH = 800
+MIN_WINDOW_HEIGHT = 600
+
+# Thumbnail Settings
+DEFAULT_THUMBNAIL_SIZE = 200
+MIN_THUMBNAIL_SIZE = 50
+MAX_THUMBNAIL_SIZE = 500
+THUMBNAIL_COLUMNS = 4
+THUMBNAIL_PADDING = 10
+THUMBNAIL_CACHE_SIZE = 100
+
+# PDF Processing Settings
+MAX_PDF_SIZE_MB = 100
+SUPPORTED_FORMATS = ["*.pdf"]
+DEFAULT_OUTPUT_NAME = "extracted_pages.pdf"
+
+# UI Theme Settings
+DARK_MODE_ENABLED = False
+PRIMARY_COLOR = "#2196F3"
+SECONDARY_COLOR = "#FFC107"
+SUCCESS_COLOR = "#4CAF50"
+ERROR_COLOR = "#F44336"
+WARNING_COLOR = "#FF9800"
+
+# Threading Settings
+MAX_WORKER_THREADS = 4
+QUEUE_CHECK_INTERVAL = 100  # milliseconds
+
+# Paths
+TEMP_DIR = "temp"
+CACHE_DIR = "cache"
